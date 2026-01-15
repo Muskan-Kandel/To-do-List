@@ -1,0 +1,160 @@
+/* css variables */
+:root
+{
+    --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+body
+{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-evenly;
+    align-items: center;
+    background: var(--gradient);
+}
+
+.btn
+{
+    color:aliceblue;
+    font-size:16px;
+    padding:8px 16px;
+    border-radius:0.3rem;
+    background-color:#4968f1;
+    border:none;
+    position:absolute;
+    right:20px;
+}
+h1,h2,h3,h4,h5,h6,p
+{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* color:aliceblue; */
+}
+
+/* for todo container */
+.todo
+{
+    display:flex;
+    flex-direction : column;
+    justify-content:space-around ; /* each item has equal space around it */
+    border-radius:2rem;
+    background-color:white;
+    height:50%;
+    width:50%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding:3rem;
+    max-width:30rem;
+}
+
+h2
+{
+    text-transform: uppercase;
+    margin:2rem;
+    color:#170528;
+}
+
+.input{
+    position:relative;
+    display:flex;
+    align-items: center;
+}
+.input-field{
+    width:100%;
+    padding:0.9rem;
+    font-size:16px;
+    border:0.1rem solid rgb(214, 212, 212);
+    border-radius:0.5rem;
+}
+
+.todo-container
+{
+    display:flex;
+    gap:1rem;
+
+}
+ul
+{
+    padding:0;
+    margin:0;
+    /* gives us scrollbar */
+    overflow-y:scroll;
+
+}
+li
+{
+    display:flex;
+    flex-direction:column;
+    gap: 1rem;
+    padding: 1rem;
+    color: rgb(103, 102, 102);
+}
+
+#todolist p
+{
+    color:#170528;
+}
+
+.disabled
+{
+    text-decoration: line-through;
+    color:gray;
+    display:flex;
+}
+/* when checkbox is unchecked */
+input[type="checkbox"]::before
+{
+    width:20px;
+    height:20px;
+    /* code for checkbox */
+    content: "\2713";
+    /* display:flex; */
+    font-size: 14px;
+    text-align:center;
+    border:0.06rem solid rgb(103, 102, 102);
+    display: inline-block;  
+    border-radius:50%;
+    color:transparent;
+
+}
+
+/* when checkbox is checked */
+input[type="checkbox"]:checked::before
+{
+    background-color:green;
+    color:white;
+    border:0.06rem solid green;
+    text-align: center;
+}
+input[type="checkbox"]
+{
+
+    appearance:none;
+    cursor:pointer;
+}
+
+.counter{
+    border: 0.06rem solid rgb(214, 212, 212);
+}
+.counter-container p
+{
+    align-self:center;
+    
+}
+.counter-container
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* delete button */
+.counter-container button
+{
+    border:none;
+    background-color:rgb(228, 225, 225);
+    padding:0.6rem;
+    border-radius:0.3rem;
+    font-size:1rem;
+}
